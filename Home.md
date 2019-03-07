@@ -12,7 +12,6 @@ Download The executable file. Installation complete.
 1. Select an image to be your logo (in the .png format)
 2. Select a folder that contains your pictures that you want to apply the logo to (.png or .jpg images only)
 3. Select a folder to save them
-![GIF of first 3 instructions](https://www.dropbox.com/s/ujwyxoansw015o7/2019-03-06_22-46-57.gif?dl=1)
 4. Click on load images button
 5. Select where you want the logo to go (Note: Windows may report the program as not responding, it is working though. If you want to make sure you can check the folder where you saved the images)
 6.  Wait
