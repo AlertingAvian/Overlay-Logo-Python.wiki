@@ -3,8 +3,7 @@
 ## Installation
 Download The executable file. Installation complete.
 
-## Known Issues
-# CURRENTLY THERE IS AN ISSUE WHEN CHANGING THE DIRECTORY. PLEASE RESTART THE PROGRAM IF YOU CHANGE THE PRODUCT IMAGE DIRECTORY
+## [Known Issues](https://github.com/AlertingAvian/Overlay-Logo-Python/issues)
 - [ ] It can't do a ton of images at once (I don't have an amount. 80 works though)
 - [ ] The program may appear unresponsive when applying the logo, please wait, the program is just applying the logo to the images. (In the future I will make those async and it shouldn't do that)
 
