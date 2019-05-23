@@ -5,7 +5,7 @@ Download The executable file. Installation complete.
 
 ## [Known Issues](https://github.com/AlertingAvian/Overlay-Logo-Python/issues)
 - [ ] It can't do a ton of images at once (I don't have an amount. 80 works though)
-- [ ] The program may appear unresponsive when applying the logo, please wait, the program is just applying the logo to the images. (In the future I will make those async and it shouldn't do that)
+- [ ] The program may appear unresponsive when applying the logo, please wait, the program is just applying the logo to the images.
 
 ## Use
 1. Select an image to be your logo (in the .png format)
